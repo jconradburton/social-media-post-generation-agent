@@ -1,0 +1,14 @@
+TODO:
+1. BUG: with image generation
+2. different user accounts or similar
+3. drop down menus (suggestions as well as custom) for audience, topic, tone
+4. maybe automation for news/current events
+5. test knowledge base feature
+6. more options for platform - maybe something longer like a medium-style blog post
+7. BUG: seems like some of the posts are referencing links that aren't in the generated post
+8. add in an option for automatic generation where the agent choses the topic, audience, style,
+everything based on previous posts or set preferences
+(maybe these can be added into the settings where they can be changed?)
+9. option to regenerate a post with edits
+10. smarter hashtag generation
+11.

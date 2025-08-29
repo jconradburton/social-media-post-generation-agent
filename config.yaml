@@ -1,0 +1,31 @@
+# Choose and configure your LLM backend here.
+# Backend options: openai, huggingface_hub, hf_local
+backend: openai
+
+openai:
+  model: gpt-3.5-turbo
+  temperature: 0.7
+
+huggingface_hub:
+  # Hosted model (requires HUGGINGFACEHUB_API_TOKEN)
+  repo_id: mistralai/Mistral-7B-Instruct-v0.1
+  temperature: 0.7
+  max_new_tokens: 400
+
+hf_local:
+  # Truly local, CPU-friendly model (free). Swap if you have GPU.
+  repo_id: google/flan-t5-base
+  temperature: 0.7
+  max_new_tokens: 400
+
+embeddings:
+  # Free local embeddings model for RAG
+  model: all-MiniLM-L6-v2
+
+search:
+  provider: tavily
+  tavily_api_key_env: TAVILY_API_KEY
+
+app:
+  title: "PostGen Agent — LLM + RAG + Tools"
+  description: "Generate LinkedIn/blog posts with styles, RAG over prior posts, and live search."

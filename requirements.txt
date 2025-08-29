@@ -1,0 +1,30 @@
+transformers>=4.42.0
+torch>=2.2.0
+
+# Core LLM & LangChain
+langchain>=0.2.3
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+langchain-huggingface>=0.0.3
+
+# RAG embeddings & vector store
+chromadb>=0.5.4
+sentence-transformers>=2.6
+
+# Web search
+tavily-python>=0.3.3
+
+# LLMs & API clients
+openai>=1.30.0
+huggingface-hub>=0.23.0
+
+# Gradio UI
+gradio>=5.31.0
+
+# PDF support
+pypdf>=4.2.0
+
+# Utilities
+pyyaml>=6.0.1
+requests>=2.31.0
